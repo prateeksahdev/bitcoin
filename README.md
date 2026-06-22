@@ -1,4 +1,4 @@
-PatrixBitcoin Core integration/staging tree
+Patrix Bitcoin Core integration/staging tree
 =====================================
 
 https://bitcoincore.org
